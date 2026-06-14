@@ -1,0 +1,92 @@
+@charset "UTF-8";
+ *{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+}
+
+.previous:hover {
+  background-color: #ddd;
+  color: black;
+}
+.previous {
+  display: inline-block;
+  padding: 8px 12px;
+  position: fixed;
+  top:10px;
+  left:10px;
+  z-index: 1000;
+  background-color: #00f2fe;
+  color: black;
+}
+.round {
+  border-radius: 25%;
+}
+
+.main-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px;
+    flex-wrap: wrap;
+    background:url('images/welcome.jpg') no-repeat center center/cover;
+}
+
+.container {
+    background: #ffffff;
+    width: 400px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+input {
+    width: 90%;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.btn {
+    width: 100%;
+    padding: 10px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.btn:hover {
+    background: #0056b3;
+}
+
+.note {
+    font-size: 13px;
+    color: red;
+    margin-top: 10px;
+}
+
+@media (max-width: 900px) {
+    .main-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}

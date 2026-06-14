@@ -1,0 +1,45 @@
+@charset "UTF-8";
+.contact-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+form, .contact-info {
+    flex: 1;
+    min-width: 300px;
+    padding: 20px;
+    background: #f9f9f9;
+    border-radius: 8px;
+}
+
+input, textarea {
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+
+.btn {
+    background-color: #d4af37; /* Gold for luxury feel */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+.map-container {
+    overflow: hidden;
+    /* The padding-bottom creates an aspect ratio (e.g., 56.25% for 16:9 ratio) */
+    padding-bottom: 75%; 
+    position: relative;
+    height: 0;
+}
+
+.map-container iframe {
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    border: 0; /* Removes the default iframe border */
+}

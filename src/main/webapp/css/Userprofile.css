@@ -1,0 +1,136 @@
+@charset "UTF-8";
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+}
+
+.previous{
+  display: inline-block;
+  padding: 8px 12px;
+  position: fixed;
+  top:10px;
+  left:10px;
+  z-index: 1000;
+  background-color: #00f2fe;
+  color: black;
+}
+.previous:hover {
+  background-color: #ddd;
+  color: black;
+}
+.round {
+  border-radius: 25%;
+}
+
+/* HEADER */
+header{
+    background:#1e3d59;
+    color:white;
+    padding:15px 30px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+header h1{
+    font-size:20px;
+    padding-left:60px;
+}
+
+/* NAV BUTTONS */
+.nav-buttons button{
+    padding:8px 15px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-weight:600;
+}
+
+.logout-btn{
+    background:#dc3545;
+    color:white;
+}
+
+/* CONTAINER */
+.container{
+    width:90%;
+    margin:30px auto;
+}
+
+/* PROFILE CARD */
+.profile-card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    display:flex;
+    align-items:center;
+    gap:20px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.profile-info h2{
+    color:#1e3d59;
+}
+
+.profile-info p{
+    margin:5px 0;
+    color:#555;
+}
+
+/* SECTION STYLE */
+.section{
+    margin-top:30px;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.section h3{
+    margin-bottom:15px;
+    color:#1e3d59;
+    border-bottom:2px solid #1e3d59;
+    padding-bottom:5px;
+}
+
+/* TABLE */
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+table th, table td{
+    padding:12px;
+    text-align:left;
+    border-bottom:1px solid #ddd;
+}
+
+table th{
+    background:#1e3d59;
+    color:white;
+}
+
+.status{
+    padding:5px 10px;
+    border-radius:20px;
+    color:white;
+    font-size:12px;
+}
+
+.confirmed{ background:green; }
+.pending{ background:orange; }
+.cancelled{ background:red; }
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .profile-card{
+        flex-direction:column;
+        text-align:center;
+    }
+}

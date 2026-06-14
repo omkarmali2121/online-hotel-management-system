@@ -1,0 +1,59 @@
+@charset "UTF-8";
+ body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f8f9fa;
+      color: #333;
+    }
+    header {
+      background: #2c3e50;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+      }
+      
+.food-item {
+  display: flex;
+  justify-content: space-between; /* Pushes content to opposite sides */
+  align-items: center;
+  margin-bottom: 15px;
+  width: 100%; /* Ensure it takes up the full container width */
+}
+.text-group {
+  display: flex;
+  flex-direction: column; /* Keeps label above the number input */
+}
+
+.order-form {
+      background: #fff;
+      margin: 30px auto;
+      padding: 20px;
+      width: 80%;
+      max-width: 600px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    .order-form button {
+      width: 100%;
+      background: #2c3e50;
+      color: #fff;
+      padding: 12px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .order-form button:hover {
+      background: #1a252f;
+    }
+/*
+input[type="checkbox"] {
+  float: right;
+  margin-top: 10px;  Adjust based on your text alignment 
+}
+
+ Clearfix to prevent layout collapse 
+.food-item::after {
+  content: "";
+  display: table;
+  clear: both;
+}*/

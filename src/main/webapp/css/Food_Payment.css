@@ -1,0 +1,76 @@
+@charset "UTF-8";
+@charset "UTF-8";
+* {
+      font-family: Arial, sans-serif;
+      background: #f2f2f2;
+      margin: 0;
+      padding: 0;
+    }
+
+/*Room Payment Section CSS*/
+    .payment-container {
+      width: 500px;
+      margin: 50px auto;
+      background: #fff;
+      padding: 25px;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      text-align: center;
+      color: #333;
+    }
+
+    .form-group {
+      margin-bottom: 15px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: bold;
+      color: #444;
+    }
+
+    input[type="text"], input[type="number"], select {
+      width: 470px;
+      padding: 10px;
+      margin:1px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+
+    .payment-options {
+      display: flex;
+      justify-content: space-between;
+      margin: 15px 0;
+    }
+
+    .payment-options label {
+      font-weight: normal;
+    }
+
+    .button {
+      width: 490px;
+      padding: 12px;
+      background: rgb(0, 132, 132);
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .button:hover {
+      background: rgb(32, 140, 249);
+    }
+
+    .note {
+      font-size: 12px;
+      color: #777;
+      text-align: center;
+      margin-top: 10px;
+    }
+    

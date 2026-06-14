@@ -1,0 +1,100 @@
+@charset "UTF-8";
+body {
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+  margin: 0;
+  padding: 20px;
+}
+
+.invoice-container {
+  max-width: 800px;
+  margin: auto;
+  background: #fff;
+  padding: 30px;
+  border: 1px solid #ddd;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.heade {
+  text-align: center;
+  border-bottom: 2px solid #333;
+  margin-bottom: 20px;
+}
+
+.heade h1 {
+  margin: 0;
+  font-size: 28px;
+  color: #333;
+}
+
+.heade p {
+  margin: 5px 0;
+  font-size: 16px;
+  color: #555;
+}
+
+.guest-info {
+  margin-bottom: 20px;
+}
+
+.guest-info h2 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #444;
+}
+
+.charges {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+.charges th, .charges td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+}
+
+.charges th {
+  background: #f0f0f0;
+}
+
+.totals {
+  text-align: right;
+  margin-top: 10px;
+}
+
+.totals p {
+  margin: 5px 0;
+}
+
+.grand-total {
+  font-size: 20px;
+  font-weight: bold;
+  color: #000;
+}
+
+.foot{
+  text-align: center;
+  border-top: 1px solid #ddd;
+  padding-top: 10px;
+  font-size: 14px;
+  color: #555;
+}
+.previous {
+  position: fixed;
+  top:10px;
+  left:10px;
+   padding: 8px 12px;
+  z-index: 1000;
+  background-color: #ddd;
+  color: black;
+  text-decoration: none;
+}
+.previous:hover {
+  background-color: #00f2fe;
+  color: black;
+}
+.round {
+  border-radius: 25%;
+}

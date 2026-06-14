@@ -1,0 +1,70 @@
+@charset "UTF-8";
+*{
+    font-family: sans-serif;
+    margin: 2px;
+    padding: 10px;
+    text-align: center;
+    
+}
+body{
+	background: url('images/restroba.jpg') no-repeat center center/cover;
+    background-attachment: fixed;
+	
+}
+/*Food Section CSS*/
+.menu-section{
+	display: flex;
+	height: auto;
+	width: 1000px;
+	
+}
+
+.menu-item {
+	height: 300px;
+	width:300px;
+	box-shadow: 0 2px 5px rgba(0,0,0,0,0.1);
+	 color:white;
+}
+
+img {
+	height: 200px;
+	width:200px;
+	object-fit: cover;
+    border-radius: 6px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+	
+}
+h2{
+	 background: rgba(0, 0, 0, 0.5);
+	box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+	 margin: 20px 0 20px;
+	 color:white;
+}
+header ,h1{
+	 background: rgba(0, 0, 0, 0.5);
+	 box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+	 margin: 20px 0 20px;
+	 width:100%;
+	 color:white;
+}
+p , h3{
+  background: rgba(0, 0, 0, 0.5);
+  font-weight: bold;
+  color:white;
+}
+
+button {
+   width: 1400px;
+   background: #2c3e50;
+   color: #fff;
+   padding: 12px;
+   border: none;
+   border-radius: 5px;
+   cursor: pointer;
+}
+button:hover {
+      background: #1a252f;
+}
+    
+
+ 

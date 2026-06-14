@@ -1,0 +1,76 @@
+@charset "UTF-8";
+*{
+margin:0;
+padding:0;
+font-family: "Segoe UI",sans-serif;
+}
+body {
+	 background: url('images/rstrorentsection.jpg') no-repeat center center/cover;
+     position: relative;
+     background-attachment: fixed;
+	height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container {
+ background: rgba(0, 0, 0, 0.5); /* semi-transparent dark layer */
+  padding: 2rem;
+  margin-top:2px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+  width: 400px;
+  text-align: center;
+}
+.booking-form {
+  background: white;
+  max-width: 450px;
+  margin: auto;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h1{
+	text-align:centr;
+}
+label {
+  width:100%;
+  display: block;
+  margin-top: 15px 5px;
+  padding:5px 5px;
+}
+
+
+.book-btn {
+  background-color: #28a745;
+  color: white;
+  margin:10px;
+  padding: 10px;
+  width: 100%;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.book-btn:hover {
+  background-color: #218838;
+}
+.previous {
+  position: fixed;
+  top:10px;
+  left:10px;
+   padding: 8px 12px;
+  z-index: 1000;
+  background-color: #ddd;
+  color: black;
+  text-decoration: none;
+}
+.previous:hover {
+  background-color: #00f2fe;
+  color: black;
+}
+.round {
+  border-radius: 25%;
+}

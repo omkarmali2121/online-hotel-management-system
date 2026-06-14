@@ -1,0 +1,106 @@
+@charset "UTF-8";
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 80%;
+  margin: 40px auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.room-form label {
+  display: block;
+  margin: 10px 0 5px;
+  font-weight: bold;
+}
+
+.room-form input, 
+.room-form select, 
+.room-form textarea {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.room-form button {
+  background: #007bff;
+  color: #fff;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.room-form button:hover {
+  background: #0056b3;
+}
+
+.room-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.room-table th, .room-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+.room-table th {
+  background: #007bff;
+  color: #fff;
+}
+
+.edit {
+  background: #28a745;
+  color: #fff;
+  border: none;
+  padding: 5px 10px;
+  margin-right: 5px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.delete {
+  background: #dc3545;
+  color: #fff;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.edit:hover { background: #218838; }
+.delete:hover { background: #c82333; }
+.previous {
+  position: fixed;
+  top:10px;
+  left:10px;
+   padding: 8px 12px;
+  z-index: 1000;
+  background-color: #ddd;
+  color: black;
+  text-decoration: none;
+}
+.previous:hover {
+  background-color: #00f2fe;
+  color: black;
+}
+.round {
+  border-radius: 25%;
+}
